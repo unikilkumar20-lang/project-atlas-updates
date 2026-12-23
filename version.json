@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "",
-  "sha256": "",
-  "releaseNotes": "Initial baseline release",
-  "publishedAt": "2026-12-23T03:20:37.541830+00:00"
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/unikilkumar20-lang/project-atlas-updates/releases/download/v1.0.9/app-release.apk",
+  "sha256": "21ff75f42039c534ffac3bdaa3350d4d269f8020a5eeab56c0653e5e1d7daa84",
+  "releaseNotes": "test(intelligence): use multi-signal explicit keywords in OCR PII sanitization test",
+  "publishedAt": "2026-12-23T03:39:20.425648+00:00"
 }
