@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.15",
-  "apkUrl": "https://github.com/unikilkumar20-lang/project-atlas-updates/releases/download/v1.0.15/app-release.apk",
-  "sha256": "9450aa114c6802b5e918c8d720cbfa899db8dded3e13d66cdf846a026a56bf28",
-  "releaseNotes": "feat(ai): bundle offline ML Kit OCR, real NSFW TFLite visual detector, and single-term/domain blocking",
-  "publishedAt": "2026-12-23T05:56:23.628444+00:00"
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "apkUrl": "https://github.com/unikilkumar20-lang/project-atlas-updates/releases/download/v1.0.17/app-release.apk",
+  "sha256": "bc2fd2f26a72360dff6a486d44b94d26a651888308d4cf3a231aa52f553c9934",
+  "releaseNotes": "fix(ui): deduplicate VPN composable cards and restore LaunchScreenMonitorDialog",
+  "publishedAt": "2026-12-23T14:11:38.667200+00:00"
 }
