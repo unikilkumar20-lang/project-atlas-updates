@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "apkUrl": "https://github.com/unikilkumar20-lang/project-atlas-updates/releases/download/v1.0.14/app-release.apk",
-  "sha256": "3094f6c4ff0c9935648884008059b19540ee2567801ff1ef5f8dfaa54de7907f",
-  "releaseNotes": "feat(update): add in-app PackageInstaller extraction, installation, and auto-reopen",
-  "publishedAt": "2026-12-23T05:34:58.138449+00:00"
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "apkUrl": "https://github.com/unikilkumar20-lang/project-atlas-updates/releases/download/v1.0.15/app-release.apk",
+  "sha256": "9450aa114c6802b5e918c8d720cbfa899db8dded3e13d66cdf846a026a56bf28",
+  "releaseNotes": "feat(ai): bundle offline ML Kit OCR, real NSFW TFLite visual detector, and single-term/domain blocking",
+  "publishedAt": "2026-12-23T05:56:23.628444+00:00"
 }
