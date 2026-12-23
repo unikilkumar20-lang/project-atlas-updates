@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "apkUrl": "https://github.com/unikilkumar20-lang/project-atlas-updates/releases/download/v1.0.13/app-release.apk",
-  "sha256": "d29c76ff8dd70b3f87e5025d907acbcef468e35b3d72b7bfe48027046c8a5edf",
-  "releaseNotes": "feat(bot): physically detach VirtualDisplay surface outside browsers and auto-resume when closed",
-  "publishedAt": "2026-12-23T05:14:06.272929+00:00"
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "apkUrl": "https://github.com/unikilkumar20-lang/project-atlas-updates/releases/download/v1.0.14/app-release.apk",
+  "sha256": "3094f6c4ff0c9935648884008059b19540ee2567801ff1ef5f8dfaa54de7907f",
+  "releaseNotes": "feat(update): add in-app PackageInstaller extraction, installation, and auto-reopen",
+  "publishedAt": "2026-12-23T05:34:58.138449+00:00"
 }
